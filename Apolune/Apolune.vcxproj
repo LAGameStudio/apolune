@@ -1530,7 +1530,9 @@
       <!-- Uses the 2011 FFmpeg API (avcodec-53); nothing calls it yet, so x64 builds leave it out until it is updated -->
       <ExcludedFromBuild Condition="'$(Platform)'=='x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="VideoTexture.cpp" />
+    <ClCompile Include="VideoTexture.cpp">
+      <ExcludedFromBuild Condition="'$(Platform)'=='x64'">true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="VirtualGUITest.cpp" />
     <ClCompile Include="VirtualWindow.cpp" />
     <ClCompile Include="vntShader.cpp" />

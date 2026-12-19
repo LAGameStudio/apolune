@@ -3,7 +3,11 @@
 #ifdef _WIN32
 #if defined(USE_WINTHREADS)
     #include <windows.h>
+#if defined(_WIN64)
+    #pragma comment(lib, "pthreadVC3") // pthreads 3.0 (libdeps/x64); 2.x had no 64-bit build here (2026)
+#else
     #pragma comment(lib, "pthreadVC2")
+#endif
 #endif
 #else
     #include <unistd.h>

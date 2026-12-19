@@ -249,7 +249,7 @@ public:
   for ( unsigned int i=0; i < (unsigned int) outline.n_contours; i++ ) {
    FT_Vector *pointList= &outline.points[startIndex];
    short endIndex = outline.contours[i];
-   char *tagList = &outline.tags[startIndex];
+   char *tagList = (char *) &outline.tags[startIndex]; // tags became unsigned char in FreeType 2.13
    short contourLength=(endIndex-startIndex) + 1;
    FreetypeContour *c=new FreetypeContour(pointList,tagList,contourLength,outline);
    if ( FT_ORIENTATION_TRUETYPE ) {
