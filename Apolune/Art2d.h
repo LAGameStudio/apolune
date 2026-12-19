@@ -779,7 +779,7 @@ public:
  void Viewport( int w, int h, bool _glViewport=false ) {
   viewport->Set(w,h);
   if ( _glViewport ) {
-   glViewport(0, 0, (GLsizei) display.w, (GLsizei) display.h);
+   glViewport(0, 0, (GLsizei) w, (GLsizei) h); // was display.w/h, which put FBO-sized drawing in the wrong place
    glDisable(GL_DEPTH_TEST);
   }
  }
@@ -874,10 +874,10 @@ public:
    else glBindBuffer(GL_ARRAY_BUFFER, vTopLeftXFlipped);
   } else if ( flipY ) glBindBuffer(GL_ARRAY_BUFFER, vTopLeftYFlipped);
   else glBindBuffer(GL_ARRAY_BUFFER, vTopLeft);
-  shader->Tint(&tint);
-  shader->UpdateUniforms(trans);
+  source->Tint(&tint);
+  source->UpdateUniforms(trans);
   glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
-  shader->Disable();
+  source->Disable();
   glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, 0);
   glBindBuffer(GL_ARRAY_BUFFER, 0);
  }
@@ -895,9 +895,9 @@ public:
    else glBindBuffer(GL_ARRAY_BUFFER, vTopLeftXFlipped);
   } else if ( flipY ) glBindBuffer(GL_ARRAY_BUFFER, vTopLeftYFlipped);
   else glBindBuffer(GL_ARRAY_BUFFER, vTopLeft);
-  shader->UpdateUniforms(trans);
+  source->UpdateUniforms(trans);
   glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0);
-  shader->Disable();
+  source->Disable();
   glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, 0);
   glBindBuffer(GL_ARRAY_BUFFER, 0);
  }
