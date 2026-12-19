@@ -2419,4 +2419,11 @@
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
+  <!-- x64: copy the 64-bit run-time DLLs (DLLs\64-bit) beside Apolune.exe after each build (2026) -->
+  <Target Name="CopyX64RuntimeDlls" AfterTargets="Build" Condition="'$(Platform)'=='x64'">
+    <ItemGroup>
+      <X64RuntimeDll Include="$(MSBuildProjectDirectory)\..\DLLs\64-bit\*.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(X64RuntimeDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
 </Project>
