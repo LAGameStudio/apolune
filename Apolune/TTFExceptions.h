@@ -12,6 +12,7 @@
 #pragma once
 
 #include <exception>
+#include <string> // std::string is no longer pulled in by <exception> (2026 fix)
 #include <vector>
 #include <map>
 #include <cstdint>

@@ -99,7 +99,8 @@ float idistance( Zdouble x, Zdouble y, Zdouble z, Zdouble xx, Zdouble yy, Zdoubl
 float rsqrtf(const float v);
 float sqrf(const float x);
 float sincf(const float x);
-#define roundf(x) floorf((x) + 0.5f)
+// roundf() is provided by the C runtime (<cmath>) since VS2013; the old
+// #define roundf(x) floorf((x) + 0.5f) broke the UCRT headers in VS2026 (2026 fix)
 // Not recommended (can store b-a) :
 #define INTERPf(a,b,c) (complete*(b-a)+a)
 inline float intAdjustf(const float x, const float diff);

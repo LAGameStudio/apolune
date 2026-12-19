@@ -43,10 +43,10 @@ Global
 		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug (Base)|Win32.Build.0 = Debug|Win32
 		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug (Base)|x64.ActiveCfg = Debug|x64
 		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug (Base)|x64.Build.0 = Debug|x64
-		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|Win32.ActiveCfg = Debug Quiet Divide by Zero Warning|Win32
-		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|Win32.Build.0 = Debug Quiet Divide by Zero Warning|Win32
-		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|x64.ActiveCfg = Debug Quiet Divide by Zero Warning|x64
-		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|x64.Build.0 = Debug Quiet Divide by Zero Warning|x64
+		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|Win32.ActiveCfg = Debug QDbyZ GL_DEBUG|Win32
+		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|Win32.Build.0 = Debug QDbyZ GL_DEBUG|Win32
+		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|x64.ActiveCfg = Debug QDbyZ GL_DEBUG|x64
+		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug QDbyZ GL_DEBUG|x64.Build.0 = Debug QDbyZ GL_DEBUG|x64
 		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug Quiet Divide by Zero Warning|Win32.ActiveCfg = Debug Quiet Divide by Zero Warning|Win32
 		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug Quiet Divide by Zero Warning|Win32.Build.0 = Debug Quiet Divide by Zero Warning|Win32
 		{231C78B0-F4B4-42B2-8A66-187064C2EAE7}.Debug Quiet Divide by Zero Warning|x64.ActiveCfg = Debug Quiet Divide by Zero Warning|x64

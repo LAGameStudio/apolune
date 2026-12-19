@@ -689,7 +689,9 @@ public:
  Zint& operator++ (int) { value+=1; return *this; }
  Zint& operator-- (int) { value-=1; return *this; }
  const int operator-() { return -value; }
-// operator size_t() { return (size_t)value; }
+#if defined(_WIN64) // size_t is 64-bit on x64, so it needs its own conversion (2026 fix)
+ operator size_t() { return (size_t)value; }
+#endif
  operator unsigned int() { return (unsigned int) value; }
  operator float() { return (float) value; }
  operator double() { return (double) value; }
@@ -921,6 +923,9 @@ public:
  Zuint& operator++ (int) { value+=1; return *this; }
  Zuint& operator-- (int) { value-=1; return *this; }
  operator int() { return (int) value; }
+#if defined(_WIN64) // size_t is 64-bit on x64, so it needs its own conversion (2026 fix)
+ operator size_t() { return (size_t)value; }
+#endif
  bool operator !() { return ( value == 0 ); }
 // Not used intentionally to create warning:
 // operator float() { return (float)value; }

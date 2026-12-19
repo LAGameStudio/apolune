@@ -70,7 +70,7 @@ SINGLE_NAMED(CSV,{})
     Strings values;
     values.SplitPush(row->s.c_str(),delimitor);
     if( values.count > 0 ) {
-     if( values.count > table.w ) {
+     if( (size_t)(int)values.count > table.w ) {
       table.IncreaseW(((size_t)(int)values.count)-table.w);
      }
      unsigned int cursor=(unsigned int)table.w;
@@ -87,7 +87,7 @@ SINGLE_NAMED(CSV,{})
     Strings values;
     values.SplitPush(row->s.c_str(),delimitor);
     if( values.count > 0 ) {
-     if( values.count > table.w ) {
+     if( (size_t)(int)values.count > table.w ) {
       table.IncreaseW(((size_t)(int)values.count)-table.w);
      }
      unsigned int cursor=(unsigned int)table.w;
