@@ -22,8 +22,8 @@ permissions:
   contents: read
 
 env:
-  # Only the LFS files the build and the x64 package need (~70 MB), not the game's art and audio.
-  LFS_INCLUDE: libdeps/lib/*.lib,libdeps/x64/lib/*.lib,libdeps/lib64/*.lib,DLLs/64-bit/*
+  # Only the LFS files the build and the x64 package need (~76 MB), not the game's art and audio.
+  LFS_INCLUDE: libdeps/lib/**/*.lib,libdeps/x64/lib/*.lib,libdeps/lib64/**/*.lib,DLLs/64-bit/*
 
 jobs:
   build:
