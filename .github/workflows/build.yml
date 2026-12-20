@@ -1,0 +1,116 @@
+# Builds Apolune with Visual Studio 2026 (v145) for Win32 and x64.
+# Every push builds both and uploads the executables as workflow artifacts.
+# Pushing a tag such as v1.0.0 also publishes a GitHub Release with both zips.
+name: Build
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+    paths-ignore:
+      - 'docs/**'
+      - '**.md'
+      - '_config.yml'
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  # Only the LFS files the build and the x64 package need (~70 MB), not the game's art and audio.
+  LFS_INCLUDE: libdeps/lib/*.lib,libdeps/x64/lib/*.lib,libdeps/lib64/*.lib,DLLs/64-bit/*
+
+jobs:
+  build:
+    # Same-repo pull requests already build on push; this skips the duplicate run.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    name: ${{ matrix.configuration }} ${{ matrix.platform }}
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        configuration: [Release]
+        platform: [Win32, x64]
+        include:
+          - platform: Win32
+            outdir: Release
+          - platform: x64
+            outdir: x64\Release
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+        with:
+          lfs: false
+
+      - name: List needed LFS objects
+        shell: bash
+        run: git lfs ls-files --long -I "$LFS_INCLUDE" | cut -d' ' -f1 | sort > .lfs-ids
+
+      - name: Restore LFS cache
+        uses: actions/cache@v6
+        with:
+          path: .git/lfs/objects
+          key: lfs-${{ hashFiles('.lfs-ids') }}
+          restore-keys: lfs-
+
+      - name: Pull LFS libraries
+        shell: bash
+        run: git lfs pull -I "$LFS_INCLUDE"
+
+      - name: Set up MSBuild
+        uses: microsoft/setup-msbuild@v3
+
+      - name: Build
+        run: >
+          msbuild Apolune.sln -m -nologo -v:minimal
+          "-p:Configuration=${{ matrix.configuration }}"
+          "-p:Platform=${{ matrix.platform }}"
+
+      - name: Gather executable and DLLs
+        shell: pwsh
+        run: |
+          $out = "${{ matrix.outdir }}"
+          $pkg = "package"
+          New-Item -ItemType Directory -Force $pkg | Out-Null
+          Copy-Item "$out\*.exe", "$out\*.dll" $pkg -ErrorAction SilentlyContinue
+          if (-not (Test-Path "$pkg\Apolune.exe")) { throw "Apolune.exe not found in $out" }
+          Get-ChildItem $pkg | Format-Table Name, Length
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: Apolune-${{ matrix.platform }}-${{ matrix.configuration }}
+          path: package/
+          retention-days: 30
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download artifacts
+        uses: actions/download-artifact@v8
+        with:
+          path: dist
+
+      - name: Zip each build
+        run: |
+          cd dist
+          for d in */; do (cd "$d" && zip -qr "../${d%/}-${GITHUB_REF_NAME}.zip" .); done
+          ls -l *.zip
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "$GITHUB_REF_NAME" dist/*.zip
+          --repo "$GITHUB_REPOSITORY" --title "Apolune $GITHUB_REF_NAME" --generate-notes
