@@ -60,7 +60,8 @@ inline float sincf(const float x){
 	return (x == 0)? 1 : sinf(x) / x;
 }
 
-#define roundf(x) floorf((x) + 0.5f)
+// roundf() is provided by the C runtime (<cmath>) since VS2013; the old
+// #define roundf(x) floorf((x) + 0.5f) broke the UCRT headers in VS2026 (2026 fix)
 
 inline float intAdjustf(const float x, const float diff = 0.01f){
 	float f = roundf(x);

@@ -14,7 +14,11 @@
 #include <al.h>
 #include <alc.h>
 //#include <AL/alu.h>
+#if defined(_WIN64)
+#include "ALURE64.h" // ALURE 1.x has no 64-bit build; this provides the calls used below (2026)
+#else
 #include <AL/alure.h>
+#endif
 #include <efx.h>
 #include <EFX-Util.h>
 #include <efx-creative.h>

@@ -1905,6 +1905,9 @@
     <ClInclude Include="BendShader.h">
       <Filter>Framework\Shaders</Filter>
     </ClInclude>
+    <ClInclude Include="ALURE64.h">
+      <Filter>Framework\Audio</Filter>
+    </ClInclude>
     <ClInclude Include="Audio.h">
       <Filter>Framework\Audio</Filter>
     </ClInclude>

@@ -45,7 +45,7 @@ public:
    if ( list_iterator ) list_iterator=list_iterator->next;
    if ( !list_iterator ) {
     index_iterator++;
-    if ( index_iterator >= lists.length ) { Rewind(); return (LISTITEMCHILD *) list_iterator.pointer; }
+    if ( (size_t)(int)index_iterator >= lists.length ) { Rewind(); return (LISTITEMCHILD *) list_iterator.pointer; }
     lists_iterator=&lists[index_iterator];
     list_iterator=lists_iterator->first;
    }

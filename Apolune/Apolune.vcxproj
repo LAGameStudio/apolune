@@ -26,11 +26,11 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
     <ProjectConfiguration Include="Debug QDbyZ GL_DEBUG|Win32">
-      <Configuration>Deug QDbyZ GL_DEBUG</Configuration>
+      <Configuration>Debug QDbyZ GL_DEBUG</Configuration>
       <Platform>Win32</Platform>
     </ProjectConfiguration>
     <ProjectConfiguration Include="Debug QDbyZ GL_DEBUG|x64">
-      <Configuration>Deug QDbyZ GL_DEBUG</Configuration>
+      <Configuration>Debug QDbyZ GL_DEBUG</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
     <ProjectConfiguration Include="Edit with Release|Win32">
@@ -127,7 +127,7 @@
     <Keyword>Win32Proj</Keyword>
     <RootNamespace>EmpireintheSky</RootNamespace>
     <ProjectName>Apolune</ProjectName>
-    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -135,194 +135,194 @@
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|Win32'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|x64'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>MultiByte</CharacterSet>
     <CLRSupport>false</CLRSupport>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Edit with Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Full Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release With Optional Logging|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Edit with Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Full Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release With Optional Logging|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Production|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Production|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Logged Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Logged Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release 2|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release 2|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Debug Symbols|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Debug Symbols|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Unoptimized Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Unoptimized Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>MultiByte</CharacterSet>
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Optimized Release|Win32'">
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Optimized Release|x64'" Label="Configuration">
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='win64|Win32'">
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='win64|x64'" Label="Configuration">
-    <PlatformToolset>v141</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ImportGroup Label="ExtensionSettings">
@@ -333,7 +333,7 @@
   <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|Win32'" Label="PropertySheets">
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
-  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|Win32'" Label="PropertySheets">
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|Win32'" Label="PropertySheets">
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|Win32'" Label="PropertySheets">
@@ -345,7 +345,7 @@
   <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|x64'" Label="PropertySheets">
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
-  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|x64'" Label="PropertySheets">
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|x64'" Label="PropertySheets">
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|x64'" Label="PropertySheets">
@@ -408,151 +408,151 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
-    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;C:\Program Files\Microsoft SDKs\Windows\v7.1\Lib;$(ReferencePath)</ReferencePath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(ReferencePath)</ReferencePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>$(SolutionDir)libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
-    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;C:\Program Files\Microsoft SDKs\Windows\v7.1\Lib;$(ReferencePath)</ReferencePath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(ReferencePath)</ReferencePath>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|Win32'">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
-    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;C:\Program Files\Microsoft SDKs\Windows\v7.1\Lib;$(ReferencePath)</ReferencePath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(ReferencePath)</ReferencePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
-    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;C:\Program Files\Microsoft SDKs\Windows\v7.1\Lib;$(ReferencePath)</ReferencePath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(ReferencePath)</ReferencePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(WindowsSdkDir)include\um;$(WindowsSdkDir)include\shared;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
     <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(WindowsSdkDir)Lib</ReferencePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(WindowsSdkDir)include\um;$(WindowsSdkDir)include\shared;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
     <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(WindowsSdkDir)Lib</ReferencePath>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|x64'">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(WindowsSdkDir)include\um;$(WindowsSdkDir)include\shared;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
     <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(WindowsSdkDir)Lib</ReferencePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|x64'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(WindowsSdkDir)include\um;$(WindowsSdkDir)include\shared;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
     <ReferencePath>$(VCInstallDir)atlmfc\lib;$(VCInstallDir)lib;$(WindowsSdkDir)Lib</ReferencePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>$(SolutionDir)libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Edit with Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Full Debug|Win32'">
     <LinkIncremental>true</LinkIncremental>
-    <IncludePath>$(SolutionDir)libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release With Optional Logging|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib64;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Edit with Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Full Debug|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release With Optional Logging|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Production|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Production|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Logged Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Logged Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release 2|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release 2|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Debug Symbols|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>$(SolutionDir)libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>$(SolutionDir)libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release with Debug Symbols|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Unoptimized Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Unoptimized Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Optimized Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\lib;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Optimized Release|x64'">
     <LinkIncremental>false</LinkIncremental>
-    <IncludePath>c:\AGAR140\libdeps\include;c:\DirectXMar09\include;$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSdkDir)include;$(FrameworkSDKDir)\include;</IncludePath>
-    <LibraryPath>c:\AGAR140\libdeps\lib;c:\DirectXMar09\lib\x86;$(VCInstallDir)lib;$(VCInstallDir)atlmfc\lib;$(WindowsSdkDir)lib;$(FrameworkSDKDir)\lib</LibraryPath>
+    <IncludePath>$(SolutionDir)libdeps\x64\include;$(SolutionDir)libdeps\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)libdeps\x64\lib;$(SolutionDir)libdeps\lib64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
@@ -572,7 +572,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>xinput.lib;steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
@@ -594,11 +594,11 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>glfw3dll.lib;glu32.lib;glew32.lib;opengl32.lib;steam_api.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;dxguid.lib;winmm.lib;xinput.lib;dinput8.lib;Wininet.lib;kernel32.lib;user32.lib;winspool.lib;comdlg32.lib;advapi32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;shell32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|Win32'">
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <Optimization>Disabled</Optimization>
@@ -616,7 +616,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>xinput.lib;steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
@@ -636,7 +636,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
@@ -657,8 +657,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>Wininet.lib;OpenCSGd.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug Quiet Divide by Zero Warning|x64'">
@@ -678,11 +677,10 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>Wininet.lib;OpenCSGd.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
-  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Deug QDbyZ GL_DEBUG|x64'">
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug QDbyZ GL_DEBUG|x64'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <Optimization>Disabled</Optimization>
@@ -699,8 +697,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>Wininet.lib;OpenCSGd.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug with RTC|x64'">
@@ -720,8 +717,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>Wininet.lib;OpenCSGd.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;zlib.lib;libpng15.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -743,7 +739,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>glfw3dll.lib;steam_api.lib;xinput.lib;WinINET.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
@@ -767,7 +763,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>steam_api.lib;xinput.lib;WinINET.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
@@ -793,7 +789,7 @@
       <GenerateDebugInformation>Debug</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>glfw3dll.lib;steam_api.lib;xinput.lib;WinINET.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
@@ -818,7 +814,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>xinput.lib;WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
@@ -833,7 +829,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
     </ClCompile>
@@ -842,8 +837,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
@@ -857,7 +851,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
     </ClCompile>
@@ -866,8 +859,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
@@ -881,7 +873,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
       <AdditionalOptions>/D "BUILD_64" %(AdditionalOptions)</AdditionalOptions>
@@ -891,8 +882,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
@@ -906,7 +896,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
     </ClCompile>
@@ -915,8 +904,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
@@ -940,7 +928,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>glfw3dll.lib;steam_api.lib;xinput.lib;WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
@@ -955,7 +943,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
       <AdditionalOptions>/D "PRODUCTION" %(AdditionalOptions)</AdditionalOptions>
@@ -965,8 +952,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>WinINET.lib;StarIOPort.lib;OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalOptions>/VERBOSE:LIB %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
@@ -989,7 +975,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>glfw3dll.lib;steam_api.lib;xinput.lib;WinINET.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
@@ -1003,7 +989,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
     </ClCompile>
@@ -1012,8 +997,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release 2|Win32'">
@@ -1036,7 +1020,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>glfw3dll.lib;steam_api.lib;xinput.lib;WinINET.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release 2|x64'">
@@ -1049,7 +1033,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
       <DebugInformationFormat>OldStyle</DebugInformationFormat>
@@ -1059,7 +1042,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release with Debug Symbols|Win32'">
@@ -1086,7 +1069,7 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>steam_api.lib;WinINET.lib;OpenCSG.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;libpng.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;corona.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;zlib.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
@@ -1101,7 +1084,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>NotSet</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <DebugInformationFormat>OldStyle</DebugInformationFormat>
       <StringPooling>false</StringPooling>
@@ -1115,9 +1097,8 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>WinINET.lib;OpenCSG.lib;freetype6.lib;gdiplus.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;libpng.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;corona.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;zlib.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
-      <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Unoptimized Release|Win32'">
@@ -1140,7 +1121,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>false</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;libpng.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;corona.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LinkTimeCodeGeneration>Default</LinkTimeCodeGeneration>
     </Link>
   </ItemDefinitionGroup>
@@ -1154,7 +1135,6 @@
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <CompileAsManaged>false</CompileAsManaged>
       <DebugInformationFormat>OldStyle</DebugInformationFormat>
       <WholeProgramOptimization>false</WholeProgramOptimization>
@@ -1164,7 +1144,7 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <EnableCOMDATFolding>false</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;libpng.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;corona.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LinkTimeCodeGeneration>Default</LinkTimeCodeGeneration>
     </Link>
   </ItemDefinitionGroup>
@@ -1234,7 +1214,7 @@
       <OptimizeReferences>true</OptimizeReferences>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
-      <AdditionalDependencies>glfw3dll.lib;steam_api.lib;xinput.lib;WinINET.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>steam_api.lib;Wininet.lib;freetype6.lib;gdiplus.lib;unrar.lib;libcurl.lib;glfw3dll.lib;libsndfile-1.lib;openal32.lib;alure32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LargeAddressAware>true</LargeAddressAware>
     </Link>
   </ItemDefinitionGroup>
@@ -1254,8 +1234,7 @@
       <OptimizeReferences>true</OptimizeReferences>
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
-      <AdditionalDependencies>OpenCSG.lib;freetype6.lib;unrar.lib;physfs.lib;LgKit1.1.lib;VAST.lib;pthreadVC2.lib;pthreadVCE2.lib;libcurl.lib;libsndfile-1.lib;libFLAC.lib;openal32.lib;alure32.lib;glew32.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;gdiplus.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>steam_api64.lib;Wininet.lib;freetype.lib;gdiplus.lib;sndfile.lib;OpenAL32.lib;xinput.lib;dxguid.lib;winmm.lib;dinput8.lib;opengl32.lib;glu32.lib;kernel32.lib;user32.lib;gdi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;advapi32.lib;comdlg32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -1547,8 +1526,13 @@
     <ClCompile Include="VBO_VNTTanBi.cpp" />
     <ClCompile Include="VBO_VT.cpp" />
     <ClCompile Include="VBO_Vw.cpp" />
-    <ClCompile Include="VideoStream.cpp" />
-    <ClCompile Include="VideoTexture.cpp" />
+    <ClCompile Include="VideoStream.cpp">
+      <!-- Uses the 2011 FFmpeg API (avcodec-53); nothing calls it yet, so x64 builds leave it out until it is updated -->
+      <ExcludedFromBuild Condition="'$(Platform)'=='x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="VideoTexture.cpp">
+      <ExcludedFromBuild Condition="'$(Platform)'=='x64'">true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="VirtualGUITest.cpp" />
     <ClCompile Include="VirtualWindow.cpp" />
     <ClCompile Include="vntShader.cpp" />
@@ -2168,6 +2152,7 @@
     <ClInclude Include="Art.h" />
     <ClInclude Include="AsciiMap.h" />
     <ClInclude Include="Attraction.h" />
+    <ClInclude Include="ALURE64.h" />
     <ClInclude Include="Audio.h" />
     <ClInclude Include="b2BlockAllocator.h" />
     <ClInclude Include="b2Body.h" />
@@ -2434,4 +2419,11 @@
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
+  <!-- x64: copy the 64-bit run-time DLLs (DLLs\64-bit) beside Apolune.exe after each build (2026) -->
+  <Target Name="CopyX64RuntimeDlls" AfterTargets="Build" Condition="'$(Platform)'=='x64'">
+    <ItemGroup>
+      <X64RuntimeDll Include="$(MSBuildProjectDirectory)\..\DLLs\64-bit\*.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(X64RuntimeDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
 </Project>
