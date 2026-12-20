@@ -637,7 +637,7 @@ public:
   Apply();
   tweenBeam.time+=FRAMETIME;
   Blending(additive);
-  art.Stretch(&tweenBeam,x,y,x2,y2);
+  art.Stretch(&tweenBeam,x,y,x2-x,y2-y);
  }
  void Render( double x, double y, double width, double length, double angle ) {
   double w2=width/2.0;
