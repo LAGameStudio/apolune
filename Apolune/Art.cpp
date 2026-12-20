@@ -306,7 +306,7 @@ void Stretchd( GLImage * source, Crayon tint, float alpha, Blends blend, Cartesi
 }
 
 void StretchdNoAlpha( GLWindow * dest, GLImage * source, Crayon tint, Blends blend, double x, double y, int w, int h ) {
- double OX=(double) dest->x+x; // x,y were ignored
+ double OX=(double) dest->x+x;
  double OY=(double) dest->y+y;
  double W=(double)w;
  double H=(double)h;

@@ -177,12 +177,7 @@ case _translucency: glBlendFunc(GL_DST_COLOR,GL_SRC_COLOR); break;
  }
 
  void Attach() {
-  // The color attachment is always a plain GL_TEXTURE_2D.  It used to become a
-  // GL_TEXTURE_2D_MULTISAMPLE whenever gl.arbMultisampleSupported was true, which is
-  // true on every modern Windows GPU (WGL_ARB_multisample).  That path asked for 0
-  // samples, attached the texture with the wrong target (GL_TEXTURE_2D) and left a
-  // texture that a sampler2D cannot read, so every FBO was incomplete and drew black.
-  // The window's multisampled pixel format has nothing to do with FBO storage.
+  // FBO color storage is a single-sample GL_TEXTURE_2D; the window's multisampled pixel format does not apply here.
   glGenTextures(1, &texture);
   glBindTexture(GL_TEXTURE_2D, texture);
   glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, mag);
@@ -190,7 +185,7 @@ case _translucency: glBlendFunc(GL_DST_COLOR,GL_SRC_COLOR); break;
   glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, s);
   glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, t);
   glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_BGRA, GL_UNSIGNED_BYTE, NULL);
-  glGenerateMipmap(GL_TEXTURE_2D); // allocate the mip chain now so LINEAR_MIPMAP_LINEAR is complete before the first Deactivate()
+  glGenerateMipmap(GL_TEXTURE_2D); // allocate the mip chain so LINEAR_MIPMAP_LINEAR is complete before the first Deactivate()
   glBindTexture(GL_TEXTURE_2D, 0);
   glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, texture, 0);
   if ( texturesNotRBOs ) {
@@ -1093,7 +1088,7 @@ public:
   GL_Report("Framebuffer::Deactivate() glGenerateMipmap" );
   glBindTexture(GL_TEXTURE_2D,0);
  
-  if ( false && samples > 0 && multisample ) { // Disabled: there is no resolve framebuffer; "texture" below is a texture name, not an FBO name, and could blit into an unrelated FBO.
+  if ( false && samples > 0 && multisample ) { // Disabled until a resolve framebuffer exists: "texture" below is a texture name, not a framebuffer name.
    // Multisample rendering so copy the pixel data in the multisample
    // color render buffer image to the FBO containing the offscreen
    // texture image.
@@ -1227,7 +1222,7 @@ public:
   GL_Report("Framebuffer::Deactivate() glGenerateMipmap" );
   glBindTexture(GL_TEXTURE_2D,0);
  
-  if ( false && samples > 0 && multisample ) { // Disabled: there is no resolve framebuffer; "texture" below is a texture name, not an FBO name, and could blit into an unrelated FBO.
+  if ( false && samples > 0 && multisample ) { // Disabled until a resolve framebuffer exists: "texture" below is a texture name, not a framebuffer name.
    // Multisample rendering so copy the pixel data in the multisample
    // color render buffer image to the FBO containing the offscreen
    // texture image.

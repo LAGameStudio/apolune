@@ -779,7 +779,7 @@ public:
  void Viewport( int w, int h, bool _glViewport=false ) {
   viewport->Set(w,h);
   if ( _glViewport ) {
-   glViewport(0, 0, (GLsizei) w, (GLsizei) h); // was display.w/h, which put FBO-sized drawing in the wrong place
+   glViewport(0, 0, (GLsizei) w, (GLsizei) h);
    glDisable(GL_DEPTH_TEST);
   }
  }
