@@ -1,5 +1,7 @@
-# Builds Apolune with Visual Studio 2026 (v145) for Win32 and x64.
-# Every push builds both and uploads the executables as workflow artifacts.
+# Builds Apolune with Visual Studio 2026 (v145) for Win32 and x64, then verifies each build:
+#   1. Dependency check: every DLL Apolune.exe needs is bundled or part of Windows, at the right architecture.
+#   2. Smoke test: the packaged exe runs windowed for 60 s (software OpenGL, null audio) without crashing or showing an error dialog.
+# Every push uploads the verified packages as workflow artifacts.
 # Pushing a tag such as v1.0.0 also publishes a GitHub Release with both zips.
 name: Build
 
@@ -22,8 +24,11 @@ permissions:
   contents: read
 
 env:
-  # Only the LFS files the build and the x64 package need (~76 MB), not the game's art and audio.
-  LFS_INCLUDE: libdeps/lib/**/*.lib,libdeps/x64/lib/*.lib,libdeps/lib64/**/*.lib,DLLs/64-bit/*
+  # LFS files for linking, packaging and the smoke test (libraries, run-time DLLs, game data). Cached between runs.
+  LFS_INCLUDE: libdeps/lib/**/*.lib,libdeps/x64/lib/*.lib,libdeps/lib64/**/*.lib,DLLs/32-bit/*,DLLs/64-bit/*,Apolune/data/**
+  # Test-only stand-ins for the GPU and sound card the runner lacks.
+  MESA_VERSION: '26.3.2'
+  OPENAL_SOFT_VERSION: '1.25.2'
 
 jobs:
   build:
@@ -40,8 +45,13 @@ jobs:
         include:
           - platform: Win32
             outdir: Release
+            dlls: DLLs\32-bit
+            # Win32 links the OpenAL router; players install OpenAL (oalinst) themselves.
+            expected: OpenAL32.dll
           - platform: x64
             outdir: x64\Release
+            dlls: DLLs\64-bit
+            expected: ''
 
     steps:
       - name: Check out
@@ -73,15 +83,51 @@ jobs:
           "-p:Configuration=${{ matrix.configuration }}"
           "-p:Platform=${{ matrix.platform }}"
 
-      - name: Gather executable and DLLs
+      - name: Package and check dependencies
+        shell: pwsh
+        run: >
+          .github/scripts/package-and-verify.ps1
+          -BuildDir "${{ matrix.outdir }}" -Platform ${{ matrix.platform }}
+          -DllSource "${{ matrix.dlls }}" -Package package
+          -ExpectedOnSystem "${{ matrix.expected }}"
+
+      - name: Restore test tools cache
+        id: tools
+        uses: actions/cache@v6
+        with:
+          path: ${{ runner.temp }}\tools
+          key: tools-mesa${{ env.MESA_VERSION }}-openal${{ env.OPENAL_SOFT_VERSION }}
+
+      - name: Download Mesa and OpenAL Soft
+        if: steps.tools.outputs.cache-hit != 'true'
         shell: pwsh
         run: |
-          $out = "${{ matrix.outdir }}"
-          $pkg = "package"
-          New-Item -ItemType Directory -Force $pkg | Out-Null
-          Copy-Item "$out\*.exe", "$out\*.dll" $pkg -ErrorAction SilentlyContinue
-          if (-not (Test-Path "$pkg\Apolune.exe")) { throw "Apolune.exe not found in $out" }
-          Get-ChildItem $pkg | Format-Table Name, Length
+          $t = "$env:RUNNER_TEMP\tools"
+          New-Item -ItemType Directory -Force $t | Out-Null
+          Invoke-WebRequest "https://github.com/pal1000/mesa-dist-win/releases/download/$env:MESA_VERSION/mesa3d-$env:MESA_VERSION-release-msvc.7z" -OutFile "$t\mesa.7z"
+          7z x "$t\mesa.7z" "-o$t\mesa" x64\opengl32.dll x64\libgallium_wgl.dll x86\opengl32.dll x86\libgallium_wgl.dll -y | Out-Null
+          Invoke-WebRequest "https://github.com/kcat/openal-soft/releases/download/$env:OPENAL_SOFT_VERSION/openal-soft-$env:OPENAL_SOFT_VERSION-bin.zip" -OutFile "$t\openal.zip"
+          Expand-Archive "$t\openal.zip" "$t\openal-tmp" -Force
+          Move-Item "$t\openal-tmp\openal-soft-$env:OPENAL_SOFT_VERSION-bin" "$t\openal"
+          Remove-Item "$t\mesa.7z", "$t\openal.zip", "$t\openal-tmp" -Recurse -Force
+          Get-ChildItem -Recurse "$t\mesa" | Select-Object FullName
+
+      - name: Smoke test
+        shell: pwsh
+        run: >
+          .github/scripts/smoke-test.ps1
+          -Package package -Platform ${{ matrix.platform }} -GameDir Apolune
+          -MesaDir "$env:RUNNER_TEMP\tools\mesa" -OpenALDir "$env:RUNNER_TEMP\tools\openal"
+          -Seconds 60 -Screenshot smoke-${{ matrix.platform }}.png
+
+      - name: Upload smoke-test screenshot
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: smoke-${{ matrix.platform }}
+          path: smoke-${{ matrix.platform }}.png
+          if-no-files-found: ignore
+          retention-days: 14
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7
