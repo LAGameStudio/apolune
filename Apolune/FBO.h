@@ -177,15 +177,14 @@ case _translucency: glBlendFunc(GL_DST_COLOR,GL_SRC_COLOR); break;
  }
 
  void Attach() {
-  // FBO color storage is a single-sample GL_TEXTURE_2D; the window's multisampled pixel format does not apply here.
   glGenTextures(1, &texture);
-  glBindTexture(GL_TEXTURE_2D, texture);
+  glBindTexture(GL_TEXTURE_2D, texture); // single-sample; window multisampling doesn't apply to FBOs
   glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, mag);
   glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, min);
   glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, s);
   glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, t);
   glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_BGRA, GL_UNSIGNED_BYTE, NULL);
-  glGenerateMipmap(GL_TEXTURE_2D); // allocate the mip chain so LINEAR_MIPMAP_LINEAR is complete before the first Deactivate()
+  glGenerateMipmap(GL_TEXTURE_2D); // mip chain needed by LINEAR_MIPMAP_LINEAR
   glBindTexture(GL_TEXTURE_2D, 0);
   glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, texture, 0);
   if ( texturesNotRBOs ) {
@@ -1088,7 +1087,7 @@ public:
   GL_Report("Framebuffer::Deactivate() glGenerateMipmap" );
   glBindTexture(GL_TEXTURE_2D,0);
  
-  if ( false && samples > 0 && multisample ) { // Disabled until a resolve framebuffer exists: "texture" below is a texture name, not a framebuffer name.
+  if ( false && samples > 0 && multisample ) { // no resolve FBO yet; "texture" is not a framebuffer name
    // Multisample rendering so copy the pixel data in the multisample
    // color render buffer image to the FBO containing the offscreen
    // texture image.
@@ -1222,7 +1221,7 @@ public:
   GL_Report("Framebuffer::Deactivate() glGenerateMipmap" );
   glBindTexture(GL_TEXTURE_2D,0);
  
-  if ( false && samples > 0 && multisample ) { // Disabled until a resolve framebuffer exists: "texture" below is a texture name, not a framebuffer name.
+  if ( false && samples > 0 && multisample ) { // no resolve FBO yet; "texture" is not a framebuffer name
    // Multisample rendering so copy the pixel data in the multisample
    // color render buffer image to the FBO containing the offscreen
    // texture image.
